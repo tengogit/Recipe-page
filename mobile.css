@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    user-select: none;
+    align-items: center;
+    overflow-x: hidden;
+    font-family: "Outfit", sans-serif;
+    background-color: hsl(30, 54%, 90%);
+    ;
+    /* font-family: "Young Serif", serif; */
+}
+
+.cont {
+    width: 375px;
+    height: auto;
+}
+
+header {
+    width: 375px;
+    height: 171px;
+    background-image: url(./assets/top-image.svg);
+}
+
+.box {
+    width: 375px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 32px 40px 32px;
+}
+
+main {
+    width: 311px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+}
+
+h1 {
+    font-family: "Young Serif", serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #312E2C;
+}
+
+h2 {
+    font-size: 16px;
+    line-height: 150%;
+    font-weight: 400;
+    color: #5F564D;
+    margin-top: 24px;
+}
+
+.txtbox2 {
+    width: 311px;
+    height: auto;
+    background-color: #FFF7FB;
+    border-radius: 12px;
+    padding-left: 24px;
+}
+
+h3 {
+    color: #7A284E;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.listbox {
+    width: 263px;
+    height: auto;
+    margin-left: 10px;
+
+}
+
+ul {
+    margin-top: 16px;
+    padding-left: 20px;
+    gap: 8px;
+}
+
+li::marker {
+    color: #7A284E;
+}
+
+li {
+    color: #5F564D;
+    font-size: 16px;
+    line-height: 150%;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+img {
+
+    margin-top: 32px;
+}
+
+h4 {
+    color: #854632;
+    font-size: 28px;
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+
+}
+
+section .txtbox3,
+footer,
+.calbox,
+.txtbox1 {
+
+    width: 311px;
+    height: auto;
+}
+
+ol {
+    padding-left: 20px;
+}
+
+ol li {
+    padding-left: 16px;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.calbox {
+    margin-top: 24px;
+
+}
+
+.caltext {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 140px;
+    width: 311px;
+    height: 24px;
+    padding-left: 30px;
+    padding-right: 30px;
+    text-align: center;
+}
+
+footer h2 {
+    margin: 0;
+}
+
+p {
+
+    color: #854632;
+    font-size: 16px;
+    font-weight: 700;
+
+
+
+
+}
+
+footer img {
+    margin-top: 0;
+}
