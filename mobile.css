@@ -10,7 +10,7 @@
 body {
     display: flex;
     flex-direction: column;
-    height: 100vh;
+    min-height: 100dvh;
     user-select: none;
     align-items: center;
     overflow-x: hidden;
@@ -18,9 +18,13 @@ body {
     background-color: hsl(30, 54%, 90%);
     ;
     /* font-family: "Young Serif", serif; */
+    scroll-behavior: smooth;
 }
-
+img{
+    width: 100%;
+}
 .cont {
+   
     width: 375px;
     height: auto;
 }
